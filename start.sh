@@ -80,7 +80,7 @@ echo -e "   - API Docs:   http://localhost:9000/docs"
 echo -e "${BLUE}====================================================${NC}"
 
 # Configurar PYTHONPATH para que encuentre el módulo 'business_backend'
-export PYTHONPATH=$PYTHONPATH:$(pwd)/..
+export PYTHONPATH=$PYTHONPATH:$(pwd)
 
 # Ejecutar el comando defined en el README
 poetry run python -m business_backend.main --port 9000
